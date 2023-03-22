@@ -30,5 +30,8 @@ Undertale Demake for Game Boy Color is currently in early stage development. The
 
 Stay tuned for updates and release information!
 
+## Scripts
+[Scripts page here](https://github.com/Undertale-GB/Undertale-GB/wiki/Scripts)
+
 
 
