@@ -1,5 +1,3 @@
-# The Battle System
-
 ## Overview
 
 The battle system is the underlying system used to create enemy battles for this project.
