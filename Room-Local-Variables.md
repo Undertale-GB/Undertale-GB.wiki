@@ -14,22 +14,22 @@ To reset the values of all Room Local Variables to their default values (which i
 5. room_local_05
 
 ### Code : 
-```
-VM_SET VAR_ROOM_LOCAL_01, 0
-VM_SET VAR_ROOM_LOCAL_02, 0
-VM_SET VAR_ROOM_LOCAL_03, 0
-VM_SET VAR_ROOM_LOCAL_04, 0
-VM_SET VAR_ROOM_LOCAL_05, 0
+```nasm
+VM_SET_CONST VAR_ROOM_LOCAL_01, 0
+VM_SET_CONST VAR_ROOM_LOCAL_02, 0
+VM_SET_CONST VAR_ROOM_LOCAL_03, 0
+VM_SET_CONST VAR_ROOM_LOCAL_04, 0
+VM_SET_CONST VAR_ROOM_LOCAL_05, 0
 ```
 
 ### adding more variables
 If you ever need more variables you can allocate one in the global variable tab, make sure to name it room_local_0X (where X is the current number of your variable) and you also need to edit the reset script to make him reset your variable
 
-## GBVM VM_SET DOC
+## GBVM VM_SET_CONST DOC
 
-`VM_SET IDXA, IDXB`
+`VM_SET_CONST IDX, VAL`
 
-Assigns variable B to variable A
+Assigns immediate value to the variable
 
-* IDXA: Variable A
-* IDXB: Variable B
+- IDX: Target variable
+- VAL: Source immediate value
