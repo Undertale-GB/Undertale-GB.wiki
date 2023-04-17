@@ -31,4 +31,9 @@ This makes it possible to easily write text into the textbox, and to display a m
 
 For this purpose we have added 2 custom events: `Display Battle Text` and `Display Battle Menu`.
 
+`Display Battle Text` writes text into this textbox, new lines are currently done using `\n`, as native new-lines are not yet supported.
+
+`Display Battle Menu` displays a menu with up to 8 items, with items automatically positioned left to right, top to bottom.
+The checkbox labeled "Split Menu into 2 Rows" splits, as is says, the menu into two rows, like the "ACT" menu for example, while leaving it unchecked puts all items into a row, with a maximum of 4 items.
+
 Page WIP
