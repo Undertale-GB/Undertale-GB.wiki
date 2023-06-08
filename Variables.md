@@ -53,3 +53,4 @@ also used to calculate what sprite to use for the main fight menu
 ## MenuSub
 Used to store the player's selection in the sub-menu, the menu inside the text box
 
+For example, MenuMain = 1 and MenuSub = 1 means attacking the first enemy.
