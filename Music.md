@@ -38,4 +38,4 @@ D-Major (slowed down)
 
 OST - 110 BPM
 
-In-game - 102.34 BPM (early encounters), 89.25 BPM (last occurence)
+In-game - 102.34 BPM (early interactions), 89.25 BPM (last occurence)
