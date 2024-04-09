@@ -6,11 +6,30 @@
   - [ ] Toriel Dialogue
   - [ ] Toriel Pathing
   - [ ] Save Menu
+- [ ] Room 06
+  - [ ] Toriel Dialogue
+  - [ ] Dummy battle
+- [ ] Room 07
+  - [ ] Optimize tileswapping
+  - [ ] Toriel
+    - [ ] Dialogue
+    - [ ] Holding hands
+    - [ ] Camera following Toriel
+- [ ] Room 08
+  - [ ] Toriel
+    - [ ] Behind pillar
+    - [ ] Dialogue
+  - [ ] Get Cellphone
+- [ ] Room 09
+  - [ ] Get Candies
+  - [ ] Flip bowl if player takes too many
 
 ### Sprites
 - [ ] Items
   - [ ] Toy Knife
   - [ ] Faded Ribbon
+  - [ ] Monster Candy
+    - [ ] Flipped bowl
 - [ ] Toriel
   - [ ] holding hand
   - [ ] hugging
@@ -34,5 +53,8 @@
 ### Plugins/Mods
 - [ ] Inventory Engine
   - [ ] Collect item
+- [ ] Pause Menu
+  - [ ] Attach menu to button
+  - [ ] Cell option
 - [ ] Save Menu
 - [ ] Battle System
