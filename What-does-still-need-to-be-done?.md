@@ -52,14 +52,14 @@
 
 ### Plugins/Mods
 - [ ] Inventory Engine
-  - [ ] Collect item
+  - [ ] Collect item (event)
 - [ ] Pause Menu
-  - [ ] Attach menu to button
+  - [ ] Attach menu to button (event)
   - [ ] CELL
-    - [ ] obtain phone
+    - [ ] obtain phone (event)
     - [ ] Phone State (no phone, Toriel, Papyrus, Undyne, Alphys/Dim.Box)
 - [ ] Save Menu
   - [ ] correct transparency
-  - [ ] Call w. custom event
+  - [ ] Show Save menu (event)
 - [ ] Battle System
   - [ ] Random encounters
