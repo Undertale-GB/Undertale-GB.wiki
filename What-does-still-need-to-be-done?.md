@@ -55,6 +55,11 @@
   - [ ] Collect item
 - [ ] Pause Menu
   - [ ] Attach menu to button
-  - [ ] Cell option
+  - [ ] CELL
+    - [ ] obtain phone
+    - [ ] Phone State (no phone, Toriel, Papyrus, Undyne, Alphys/Dim.Box)
 - [ ] Save Menu
+  - [ ] correct transparency
+  - [ ] Call w. custom event
 - [ ] Battle System
+  - [ ] Random encounters
