@@ -25,7 +25,7 @@ The Undertale Demake for Game Boy Color project is being developed by a team of 
 - **Tijflalol**
 - **StiKDev**
 - **Miles**
-- **Elias**
+- **Elias "SealKode"**
 
 ## Project Status
 
