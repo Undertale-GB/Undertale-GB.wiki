@@ -51,10 +51,10 @@
   - [ ] Puzzle Done
 
 ### Plugins/Mods
-- [ ] Inventory Engine
-  - [ ] Collect item (event)
+- [X] Inventory Engine
+  - [X] Collect item (event)
 - [ ] Pause Menu
-  - [ ] Attach menu to button (event)
+  - [X] Attach menu to button (event)
   - [ ] CELL
     - [ ] obtain phone (event)
     - [ ] Phone State (no phone, Toriel, Papyrus, Undyne, Alphys/Dim.Box)
